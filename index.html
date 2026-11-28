@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT. Solusi Nirwana Mandiri</title>
+    <style>
+        /* 
+         * CSS MURNI TANPA JAVASCRIPT
+         * Sangat aman untuk WordPress.com versi Gratis 
+         */
+
+        /* Import Font Google: Plus Jakarta Sans */
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+
+        /* Variabel Warna Identity */
+        :root {
+            --forest-green: #1B3D2F; 
+            --ivory: #FFFFF0;
+            --beige: #F5F5DC;
+            --gold: #D4AF37;
+            --gold-light: #F7E7CE;
+            --text-dark: #2C332E;
+            --text-light: #5A635D;
+        }
+
+        /* Reset & Base Scoping (Agar tidak bertabrakan dengan tema bawaan WP) */
+        .snm-wrapper {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--ivory);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            overflow-x: hidden;
+        }
+
+        .snm-wrapper * {
+            box-sizing: inherit;
+        }
+
+        .snm-wrapper h1, .snm-wrapper h2, .snm-wrapper h3, .snm-wrapper p {
+            margin: 0 0 1rem 0;
+        }
+
+        /* Utility Classes */
+        .snm-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .snm-section {
+            padding: 80px 0;
+        }
+
+        .snm-section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--forest-green);
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .snm-section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 50px;
+            font-size: 1.1rem;
+        }
+
+        /* 1. Hero Section */
+        .snm-hero {
+            background-color: var(--forest-green);
+            color: var(--ivory);
+            padding: 120px 20px;
+            text-align: center;
+            border-bottom: 8px solid var(--gold);
+        }
+
+        .snm-hero h1 {
+            font-size: 3rem;
+            color: var(--gold-light);
+            font-weight: 700;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .snm-hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            color: var(--ivory);
+            font-weight: 300;
+        }
+
+        /* 2. About Us Section */
+        .snm-about {
+            background-color: var(--ivory);
+            text-align: center;
+        }
+
+        .snm-about p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            color: var(--text-light);
+        }
+
+        /* 3. Our Products Section */
+        .snm-products {
+            background-color: var(--beige);
+        }
+
+        .snm-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .snm-card {
+            background: var(--ivory);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            border-bottom: 4px solid transparent;
+        }
+
+        .snm-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-bottom: 4px solid var(--gold);
+        }
+
+        .snm-card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #eee;
+        }
+
+        .snm-card-content {
+            padding: 20px;
+        }
+
+        .snm-card-title {
+            font-size: 1.2rem;
+            color: var(--forest-green);
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .snm-card-spec {
+            font-size: 0.95rem;
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        /* 4. Why Choose Us Section */
+        .snm-why {
+            background-color: var(--ivory);
+        }
+
+        .snm-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+
+        .snm-feature-item {
+            padding: 30px;
+            border: 1px solid var(--beige);
+            border-radius: 12px;
+            background-color: #fff;
+        }
+
+        .snm-feature-icon {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .snm-feature-title {
+            color: var(--forest-green);
+            font-weight: 600;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        /* 5. Contact Section */
+        .snm-contact {
+            background-color: var(--forest-green);
+            color: var(--ivory);
+            text-align: center;
+            padding: 100px 0;
+        }
+
+        .snm-contact .snm-section-title {
+            color: var(--gold-light);
+        }
+
+        .snm-contact .snm-section-subtitle {
+            color: var(--ivory);
+        }
+
+        .snm-btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .snm-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .snm-btn-wa {
+            background-color: #25D366; /* Warna khas WhatsApp */
+            color: #ffffff;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+
+        .snm-btn-wa:hover {
+            background-color: #20BA56;
+            transform: scale(1.05);
+        }
+
+        .snm-btn-email {
+            background-color: var(--gold);
+            color: var(--forest-green);
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .snm-btn-email:hover {
+            background-color: #B5952F;
+            transform: scale(1.05);
+        }
+
+        /* 6. Footer */
+        .snm-footer {
+            background-color: #12291F; /* Lebih gelap dari forest green */
+            color: #8D9991;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+        }
+
+        .snm-footer strong {
+            color: var(--gold-light);
+        }
+
+        /* Responsif (Mobile) */
+        @media (max-width: 768px) {
+            .snm-hero h1 { font-size: 2.2rem; }
+            .snm-section-title { font-size: 2rem; }
+            .snm-btn { width: 100%; max-width: 300px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Pembungkus Utama (Agar tidak merusak layout asli WordPress) -->
+<div class="snm-wrapper" id="snm-landing">
+
+    <!-- 1. HERO SECTION -->
+    <section class="snm-hero">
+        <div class="snm-container">
+            <h1>PT. Solusi Nirwana Mandiri</h1>
+            <p>Menghadirkan standar kenyamanan tertinggi untuk tamu Anda. Kami menyediakan produk amenities hotel premium, minimalis, dan elegan dengan kualitas terbaik.</p>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT US SECTION -->
+    <section class="snm-section snm-about">
+        <div class="snm-container">
+            <h2 class="snm-section-title">About Us</h2>
+            <p class="snm-section-subtitle">Profil Perusahaan</p>
+            <p>PT. Solusi Nirwana Mandiri adalah mitra terpercaya bagi industri perhotelan dan pariwisata. Kami berdedikasi untuk memproduksi dan mendistribusikan perlengkapan amenities yang menggabungkan estetika desain minimalis, fungsi maksimal, dan kesan premium. Kami memahami bahwa setiap detail kecil di kamar hotel berkontribusi besar pada pengalaman menginap tamu Anda.</p>
+        </div>
+    </section>
+
+    <!-- 3. OUR PRODUCTS SECTION -->
+    <section class="snm-section snm-products">
+        <div class="snm-container">
+            <h2 class="snm-section-title">Our Products</h2>
+            <p class="snm-section-subtitle">Katalog Amenities Premium Kami</p>
+            
+            <div class="snm-grid">
+                <!-- Produk 1 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1599305090598-fe179d501227?auto=format&fit=crop&w=400&q=80" alt="Sandal Hotel" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Sandal Hotel</h3>
+                        <div class="snm-card-spec">Ketebalan: 4.0 mm</div>
+                    </div>
+                </div>
+                <!-- Produk 2 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1554372562-83b63266eb25?auto=format&fit=crop&w=400&q=80" alt="Dental Kit" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Dental Kit</h3>
+                        <div class="snm-card-spec">1 Set</div>
+                    </div>
+                </div>
+                <!-- Produk 3 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80" alt="Shower Gel" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Shower Gel</h3>
+                        <div class="snm-card-spec">1 Pcs</div>
+                    </div>
+                </div>
+                <!-- Produk 4 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80" alt="Shampo" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Shampo</h3>
+                        <div class="snm-card-spec">1 Pcs</div>
+                    </div>
+                </div>
+                <!-- Produk 5 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1624513651139-2b474e2d3122?auto=format&fit=crop&w=400&q=80" alt="Sisir" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Sisir</h3>
+                        <div class="snm-card-spec">1 Pcs</div>
+                    </div>
+                </div>
+                <!-- Produk 6 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=400&q=80" alt="Sabun Batang" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Sabun Batang</h3>
+                        <div class="snm-card-spec">1 Pcs</div>
+                    </div>
+                </div>
+                <!-- Produk 7 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1629198688000-71f23e745b6e?auto=format&fit=crop&w=400&q=80" alt="Cotton Bud" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Cotton bud</h3>
+                        <div class="snm-card-spec">2 Pcs</div>
+                    </div>
+                </div>
+                <!-- Produk 8 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1512496015851-a1cbf561494c?auto=format&fit=crop&w=400&q=80" alt="Cukur Jenggot" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Cukur Jenggot</h3>
+                        <div class="snm-card-spec">1 Set</div>
+                    </div>
+                </div>
+                <!-- Produk 9 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1618507204481-b5860d5e1cc1?auto=format&fit=crop&w=400&q=80" alt="Shower Cap" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Shower Cap</h3>
+                        <div class="snm-card-spec">1 Pcs</div>
+                    </div>
+                </div>
+                <!-- Produk 10 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?auto=format&fit=crop&w=400&q=80" alt="Pencil" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Pencil</h3>
+                        <div class="snm-card-spec">1 Pcs</div>
+                    </div>
+                </div>
+                <!-- Produk 11 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1579893976450-482a4d95b5e7?auto=format&fit=crop&w=400&q=80" alt="Adukan Gula" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Adukan Gula</h3>
+                        <div class="snm-card-spec">2 Pcs</div>
+                    </div>
+                </div>
+                <!-- Produk 12 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1614798319116-63e527d49dc8?auto=format&fit=crop&w=400&q=80" alt="Tutup Gelas" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Tutup Gelas</h3>
+                        <div class="snm-card-spec">1 Pcs</div>
+                    </div>
+                </div>
+                <!-- Produk 13 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1611077544837-97d81a4b6099?auto=format&fit=crop&w=400&q=80" alt="Tatakan Gelas" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Tatakan Gelas</h3>
+                        <div class="snm-card-spec">1 Pcs</div>
+                    </div>
+                </div>
+                <!-- Produk 14 -->
+                <div class="snm-card">
+                    <img src="https://images.unsplash.com/photo-1584305574647-0cc9ec9ce31c?auto=format&fit=crop&w=400&q=80" alt="Laundry Bag" class="snm-card-img">
+                    <div class="snm-card-content">
+                        <h3 class="snm-card-title">Laundry Bag</h3>
+                        <div class="snm-card-spec">1 Pcs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. WHY CHOOSE US SECTION -->
+    <section class="snm-section snm-why">
+        <div class="snm-container">
+            <h2 class="snm-section-title">Why Choose Us</h2>
+            <p class="snm-section-subtitle">Nilai Lebih yang Kami Berikan</p>
+            
+            <div class="snm-features">
+                <div class="snm-feature-item">
+                    <div class="snm-feature-icon">✦</div>
+                    <h3 class="snm-feature-title">Premium Quality</h3>
+                    <p>Bahan pilihan dengan standar kontrol kualitas ketat untuk memastikan kenyamanan dan keamanan pengguna.</p>
+                </div>
+                <div class="snm-feature-item">
+                    <div class="snm-feature-icon">✦</div>
+                    <h3 class="snm-feature-title">Elegant Design</h3>
+                    <p>Desain minimalis dan bersih yang mudah menyatu dengan tema kemewahan berbagai kamar hotel.</p>
+                </div>
+                <div class="snm-feature-item">
+                    <div class="snm-feature-icon">✦</div>
+                    <h3 class="snm-feature-title">Timely Delivery</h3>
+                    <p>Komitmen tinggi terhadap ketepatan waktu pengiriman untuk menjamin kelancaran operasional properti Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONTACT US SECTION -->
+    <section class="snm-section snm-contact">
+        <div class="snm-container">
+            <h2 class="snm-section-title">Hubungi Kami</h2>
+            <p class="snm-section-subtitle">Pesan sekarang atau konsultasikan kebutuhan amenities Anda.</p>
+            
+            <div class="snm-btn-group">
+                <!-- Link Direct WhatsApp + Pesan Otomatis -->
+                <a href="https://wa.me/6283871440227?text=Halo%20PT.%20Solusi%20Nirwana%20Mandiri,%20saya%20tertarik%20dengan%20katalog%20produk%20amenities%20dan%20ingin%20berdiskusi%20lebih%20lanjut." target="_blank" class="snm-btn snm-btn-wa">
+                    Chat WhatsApp
+                </a>
+                
+                <!-- Link Direct Email + Subjek Otomatis -->
+                <a href="mailto:punimuliani@gmail.com?subject=Inquiry%20Produk%20Amenities%20Hotel" class="snm-btn snm-btn-email">
+                    Kirim Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER -->
+    <footer class="snm-footer">
+        <div class="snm-container">
+            <p>&copy; 2026 <strong>PT. Solusi Nirwana Mandiri</strong>. All Rights Reserved.</p>
+            <p>Penyedia Produk Amenities Hotel Premium.</p>
+        </div>
+    </footer>
+
+</div>
+
+</body>
+</html>
